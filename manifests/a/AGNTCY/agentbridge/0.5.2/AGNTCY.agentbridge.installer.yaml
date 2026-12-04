@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: AGNTCY.agentbridge
+PackageVersion: 0.5.2
+InstallerType: zip
+NestedInstallerType: portable
+Commands:
+- agentbridge
+ReleaseDate: 2026-12-04
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/agntcy/agentbridge/releases/download/agntcy-agentbridge-cli-v0.5.2/agentbridge-v0.5.2-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 0052E9F08C62FA44F64D94358A26EAFC30EDE2A8F4AFE4D4055D34C571D9528C
+  NestedInstallerFiles:
+  - RelativeFilePath: agentbridge-v0.5.2-x86_64-pc-windows-msvc\agentbridge.exe
+    PortableCommandAlias: agentbridge
+ManifestType: installer
+ManifestVersion: 1.12.0
