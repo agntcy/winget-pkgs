@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: AGNTCY.polisctl
+PackageVersion: 0.2.0
+InstallerType: zip
+NestedInstallerType: portable
+Commands:
+- polisctl
+ReleaseDate: 2026-12-06
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/agntcy/polis/releases/download/agntcy-polis-cli-v0.2.0/polisctl-v0.2.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 12DBADC6097B1740E91CA1F07695F73BDED179F3C6853A7A9C041B57B8D39F17
+  NestedInstallerFiles:
+  - RelativeFilePath: polisctl-v0.2.0-x86_64-pc-windows-msvc\polisctl.exe
+    PortableCommandAlias: polisctl
+ManifestType: installer
+ManifestVersion: 1.12.0
