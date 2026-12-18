@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: AGNTCY.slim-otelcol
+PackageVersion: 0.5.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: slim-otelcol.exe
+  PortableCommandAlias: slim-otelcol
+Commands:
+- slim-otelcol
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/agntcy/slim-otel/releases/download/v0.5.1/slim-otelcol-windows-amd64.zip
+  InstallerSha256: 7827764C3486FFFCDEFDB3DF94599790387652CFE1DB8F7DB7B0D64CFAF4BB9D
+- Architecture: arm64
+  InstallerUrl: https://github.com/agntcy/slim-otel/releases/download/v0.5.1/slim-otelcol-windows-arm64.zip
+  InstallerSha256: 03822DA254B729864E97693F3771C96F1830E9355EB36ABF21718410D934B6FE
+ManifestType: installer
+ManifestVersion: 1.12.0
