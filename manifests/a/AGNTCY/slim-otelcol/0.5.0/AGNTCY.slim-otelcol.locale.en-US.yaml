@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: AGNTCY.slim-otelcol
+PackageVersion: 0.5.0
+PackageLocale: en-US
+Publisher: AGNTCY
+PublisherUrl: https://github.com/agntcy
+PublisherSupportUrl: https://github.com/agntcy/slim-otel/issues
+Author: AGNTCY Contributors
+PackageName: slim-otelcol
+PackageUrl: https://github.com/agntcy/slim-otel
+License: Apache-2.0
+LicenseUrl: https://github.com/agntcy/slim-otel/blob/v0.5.0/LICENSE
+ShortDescription: OpenTelemetry Collector distribution with SLIM exporter and receiver
+Moniker: slim-otelcol
+Tags:
+- agntcy
+- collector
+- observability
+- opentelemetry
+- slim
+- telemetry
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://github.com/agntcy/slim-otel/blob/v0.5.0/docs/slim-otel.md
+ReleaseNotesUrl: https://github.com/agntcy/slim-otel/releases/tag/v0.5.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
